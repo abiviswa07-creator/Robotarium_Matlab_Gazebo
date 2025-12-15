@@ -1,0 +1,4 @@
+source;share/robotarium_gazebo/local_setup.bash
+source;share/robotarium_gazebo/local_setup.dsv
+source;share/robotarium_gazebo/local_setup.sh
+source;share/robotarium_gazebo/local_setup.zsh

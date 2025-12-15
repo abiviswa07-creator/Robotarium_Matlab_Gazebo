@@ -1,0 +1,3 @@
+[console_scripts]
+robotarium_node = robotarium_node.robotarium:main
+

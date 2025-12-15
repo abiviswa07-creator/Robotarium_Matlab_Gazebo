@@ -1,0 +1,4 @@
+Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo
+Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo

@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/PKG-INFO
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/SOURCES.txt
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/dependency_links.txt
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/entry_points.txt
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/requires.txt
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/top_level.txt
+../../../build/robotarium_bringup/robotarium_bringup.egg-info/zip-safe
+launch/spawn_robotarium.launch.py
+resource/robotarium_bringup
+robotarium_bringup/__init__.py
+robotarium_bringup/spawn_gritsbotx.py
+robotarium_bringup/spawn_robot.py

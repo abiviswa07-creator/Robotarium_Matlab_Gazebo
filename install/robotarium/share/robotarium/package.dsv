@@ -1,0 +1,8 @@
+source;share/robotarium/hook/cmake_prefix_path.ps1
+source;share/robotarium/hook/cmake_prefix_path.dsv
+source;share/robotarium/hook/cmake_prefix_path.sh
+source;share/robotarium/local_setup.bash
+source;share/robotarium/local_setup.dsv
+source;share/robotarium/local_setup.ps1
+source;share/robotarium/local_setup.sh
+source;share/robotarium/local_setup.zsh

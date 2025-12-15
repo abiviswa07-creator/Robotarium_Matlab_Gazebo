@@ -1,0 +1,23 @@
+[0.748s] Invoking command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_node build --build-base /home/abhinav/robotarium_ws/build/robotarium_node/build install --record /home/abhinav/robotarium_ws/build/robotarium_node/install.log --install-scripts $base/lib/robotarium_node --single-version-externally-managed install_data
+[0.901s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.901s]   warnings.warn(
+[0.907s] running egg_info
+[0.908s] writing ../../../build/robotarium_node/robotarium_node.egg-info/PKG-INFO
+[0.909s] writing dependency_links to ../../../build/robotarium_node/robotarium_node.egg-info/dependency_links.txt
+[0.909s] writing entry points to ../../../build/robotarium_node/robotarium_node.egg-info/entry_points.txt
+[0.909s] writing requirements to ../../../build/robotarium_node/robotarium_node.egg-info/requires.txt
+[0.909s] writing top-level names to ../../../build/robotarium_node/robotarium_node.egg-info/top_level.txt
+[0.910s] reading manifest file '../../../build/robotarium_node/robotarium_node.egg-info/SOURCES.txt'
+[0.910s] writing manifest file '../../../build/robotarium_node/robotarium_node.egg-info/SOURCES.txt'
+[0.910s] running build
+[0.910s] running build_py
+[0.911s] running install
+[0.911s] running install_lib
+[0.912s] running install_data
+[0.912s] running install_egg_info
+[0.913s] removing '/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node-1.0.0-py3.10.egg-info' (and everything under it)
+[0.913s] Copying ../../../build/robotarium_node/robotarium_node.egg-info to /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node-1.0.0-py3.10.egg-info
+[0.914s] running install_scripts
+[0.929s] Installing robotarium_node script to /home/abhinav/robotarium_ws/install/robotarium_node/lib/robotarium_node
+[0.929s] writing list of installed files to '/home/abhinav/robotarium_ws/build/robotarium_node/install.log'
+[0.952s] Invoked command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_node build --build-base /home/abhinav/robotarium_ws/build/robotarium_node/build install --record /home/abhinav/robotarium_ws/build/robotarium_node/install.log --install-scripts $base/lib/robotarium_node --single-version-externally-managed install_data

@@ -1,0 +1,17 @@
+[0.787s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_coverage': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_coverage/build --no-deps symlink_data
+[0.986s] running develop
+[1.125s] running egg_info
+[1.125s] writing robotarium_coverage.egg-info/PKG-INFO
+[1.125s] writing dependency_links to robotarium_coverage.egg-info/dependency_links.txt
+[1.125s] writing entry points to robotarium_coverage.egg-info/entry_points.txt
+[1.125s] writing requirements to robotarium_coverage.egg-info/requires.txt
+[1.125s] writing top-level names to robotarium_coverage.egg-info/top_level.txt
+[1.127s] reading manifest file 'robotarium_coverage.egg-info/SOURCES.txt'
+[1.128s] writing manifest file 'robotarium_coverage.egg-info/SOURCES.txt'
+[1.129s] running build_ext
+[1.129s] Creating /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium-coverage.egg-link (link to .)
+[1.129s] Installing pf_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+[1.130s] 
+[1.130s] Installed /home/abhinav/robotarium_ws/build/robotarium_coverage
+[1.130s] running symlink_data
+[1.167s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_coverage' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_coverage/build --no-deps symlink_data

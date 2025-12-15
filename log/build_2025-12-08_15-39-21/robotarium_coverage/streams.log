@@ -1,0 +1,27 @@
+[0.751s] Invoking command in '/home/abhinav/robotarium_ws/src/robotarium_coverage': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robotarium_coverage build --build-base /home/abhinav/robotarium_ws/build/robotarium_coverage/build install --record /home/abhinav/robotarium_ws/build/robotarium_coverage/install.log --single-version-externally-managed install_data
+[0.910s] running egg_info
+[0.910s] writing ../../build/robotarium_coverage/robotarium_coverage.egg-info/PKG-INFO
+[0.910s] writing dependency_links to ../../build/robotarium_coverage/robotarium_coverage.egg-info/dependency_links.txt
+[0.910s] writing entry points to ../../build/robotarium_coverage/robotarium_coverage.egg-info/entry_points.txt
+[0.910s] writing requirements to ../../build/robotarium_coverage/robotarium_coverage.egg-info/requires.txt
+[0.910s] writing top-level names to ../../build/robotarium_coverage/robotarium_coverage.egg-info/top_level.txt
+[0.912s] reading manifest file '../../build/robotarium_coverage/robotarium_coverage.egg-info/SOURCES.txt'
+[0.912s] writing manifest file '../../build/robotarium_coverage/robotarium_coverage.egg-info/SOURCES.txt'
+[0.912s] running build
+[0.912s] running build_py
+[0.912s] copying robotarium_coverage/voronoi_coverage.py -> /home/abhinav/robotarium_ws/build/robotarium_coverage/build/lib/robotarium_coverage
+[0.913s] running install
+[0.913s] running install_lib
+[0.913s] copying /home/abhinav/robotarium_ws/build/robotarium_coverage/build/lib/robotarium_coverage/voronoi_coverage.py -> /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium_coverage
+[0.914s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium_coverage/voronoi_coverage.py to voronoi_coverage.cpython-310.pyc
+[0.914s] running install_data
+[0.914s] running install_egg_info
+[0.916s] removing '/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium_coverage-0.0.0-py3.10.egg-info' (and everything under it)
+[0.916s] Copying ../../build/robotarium_coverage/robotarium_coverage.egg-info to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium_coverage-0.0.0-py3.10.egg-info
+[0.916s] running install_scripts
+[0.931s] Installing frontier_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+[0.931s] Installing pf_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+[0.931s] Installing sweep_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+[0.931s] Installing voronoi_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+[0.931s] writing list of installed files to '/home/abhinav/robotarium_ws/build/robotarium_coverage/install.log'
+[0.958s] Invoked command in '/home/abhinav/robotarium_ws/src/robotarium_coverage' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robotarium_coverage build --build-base /home/abhinav/robotarium_ws/build/robotarium_coverage/build install --record /home/abhinav/robotarium_ws/build/robotarium_coverage/install.log --single-version-externally-managed install_data

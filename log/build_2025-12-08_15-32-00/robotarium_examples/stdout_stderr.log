@@ -1,0 +1,88 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+  warnings.warn(
+running develop
+Removing /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium-examples.egg-link (link to .)
+/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+  warnings.warn(
+running egg_info
+writing ../../../build/robotarium_examples/robotarium_examples.egg-info/PKG-INFO
+writing dependency_links to ../../../build/robotarium_examples/robotarium_examples.egg-info/dependency_links.txt
+writing entry points to ../../../build/robotarium_examples/robotarium_examples.egg-info/entry_points.txt
+writing requirements to ../../../build/robotarium_examples/robotarium_examples.egg-info/requires.txt
+writing top-level names to ../../../build/robotarium_examples/robotarium_examples.egg-info/top_level.txt
+reading manifest file '../../../build/robotarium_examples/robotarium_examples.egg-info/SOURCES.txt'
+writing manifest file '../../../build/robotarium_examples/robotarium_examples.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/formation_control
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/formation_control/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/formation_control
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/formation_control/formation_control.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/formation_control
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_pose/uni_go_to_pose_hybrid.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_pose/uni_go_to_pose_clf.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_pose/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_point/uni_go_to_point.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_point/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/go_to_point/si_go_to_point.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/barrier_certificates/uni_barriers_with_boundary.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/barrier_certificates/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/barrier_certificates/si_barriers_with_boundary.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/barrier_certificates/barrier_certificates.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/barrier_certificates/uni_dd_barriers_with_boundary.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/consensus/consensus.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/consensus/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/consensus/consensus_fewer_errors.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/data_saving
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/data_saving/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/data_saving
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/data_saving/leader_follower_save_data.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/data_saving
+creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/leader_follower_static
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/leader_follower_static/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/leader_follower_static
+copying /home/abhinav/robotarium_ws/build/robotarium_examples/build/lib/robotarium_examples/leader_follower_static/leader_follower.py -> /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/leader_follower_static
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/formation_control/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/formation_control/formation_control.py to formation_control.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose/uni_go_to_pose_hybrid.py to uni_go_to_pose_hybrid.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose/uni_go_to_pose_clf.py to uni_go_to_pose_clf.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_pose/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point/uni_go_to_point.py to uni_go_to_point.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/go_to_point/si_go_to_point.py to si_go_to_point.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates/uni_barriers_with_boundary.py to uni_barriers_with_boundary.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates/si_barriers_with_boundary.py to si_barriers_with_boundary.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates/barrier_certificates.py to barrier_certificates.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/barrier_certificates/uni_dd_barriers_with_boundary.py to uni_dd_barriers_with_boundary.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus/consensus.py to consensus.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/consensus/consensus_fewer_errors.py to consensus_fewer_errors.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/data_saving/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/data_saving/leader_follower_save_data.py to leader_follower_save_data.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/leader_follower_static/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples/leader_follower_static/leader_follower.py to leader_follower.cpython-310.pyc
+running install_data
+copying resource/robotarium_examples -> /home/abhinav/robotarium_ws/install/robotarium_examples/share/ament_index/resource_index/packages
+copying package.xml -> /home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples
+running install_egg_info
+Copying ../../../build/robotarium_examples/robotarium_examples.egg-info to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium_examples-1.0.0-py3.10.egg-info
+running install_scripts
+Installing barrier_certificates script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing consensus script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing consensus_fewer_errors script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing formation_control script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing leader_follower script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing leader_follower_save_data script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing si_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing si_go_to_point script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing uni_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing uni_dd_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing uni_go_to_point script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing uni_go_to_pose_clf script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+Installing uni_go_to_pose_hybrid script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+writing list of installed files to '/home/abhinav/robotarium_ws/build/robotarium_examples/install.log'

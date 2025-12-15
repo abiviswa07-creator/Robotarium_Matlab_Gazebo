@@ -1,0 +1,20 @@
+[0.808s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_bringup': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data
+[0.986s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.986s]   warnings.warn(
+[1.009s] running develop
+[1.143s] running egg_info
+[1.143s] writing robotarium_bringup.egg-info/PKG-INFO
+[1.143s] writing dependency_links to robotarium_bringup.egg-info/dependency_links.txt
+[1.144s] writing entry points to robotarium_bringup.egg-info/entry_points.txt
+[1.144s] writing requirements to robotarium_bringup.egg-info/requires.txt
+[1.144s] writing top-level names to robotarium_bringup.egg-info/top_level.txt
+[1.145s] reading manifest file 'robotarium_bringup.egg-info/SOURCES.txt'
+[1.146s] writing manifest file 'robotarium_bringup.egg-info/SOURCES.txt'
+[1.147s] running build_ext
+[1.147s] Creating /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium-bringup.egg-link (link to .)
+[1.148s] Installing spawn_gritsbotx script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[1.148s] Installing spawn_robot script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[1.148s] 
+[1.148s] Installed /home/abhinav/robotarium_ws/build/robotarium_bringup
+[1.148s] running symlink_data
+[1.180s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_bringup' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing robotarium_coverage.egg-info/PKG-INFO
+writing dependency_links to robotarium_coverage.egg-info/dependency_links.txt
+writing entry points to robotarium_coverage.egg-info/entry_points.txt
+writing requirements to robotarium_coverage.egg-info/requires.txt
+writing top-level names to robotarium_coverage.egg-info/top_level.txt
+reading manifest file 'robotarium_coverage.egg-info/SOURCES.txt'
+writing manifest file 'robotarium_coverage.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages/robotarium-coverage.egg-link (link to .)
+Installing pf_coverage script to /home/abhinav/robotarium_ws/install/robotarium_coverage/lib/robotarium_coverage
+
+Installed /home/abhinav/robotarium_ws/build/robotarium_coverage
+running symlink_data
+symbolically linking /home/abhinav/robotarium_ws/build/robotarium_coverage/resource/robotarium_coverage -> /home/abhinav/robotarium_ws/install/robotarium_coverage/share/ament_index/resource_index/packages
+symbolically linking /home/abhinav/robotarium_ws/build/robotarium_coverage/package.xml -> /home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage

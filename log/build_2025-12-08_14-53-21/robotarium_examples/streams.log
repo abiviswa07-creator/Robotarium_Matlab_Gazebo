@@ -1,0 +1,33 @@
+[0.412s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_examples': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_examples/build --no-deps symlink_data --force
+[0.556s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.557s]   warnings.warn(
+[0.574s] running develop
+[0.681s] running egg_info
+[0.681s] writing robotarium_examples.egg-info/PKG-INFO
+[0.681s] writing dependency_links to robotarium_examples.egg-info/dependency_links.txt
+[0.681s] writing entry points to robotarium_examples.egg-info/entry_points.txt
+[0.681s] writing requirements to robotarium_examples.egg-info/requires.txt
+[0.681s] writing top-level names to robotarium_examples.egg-info/top_level.txt
+[0.683s] reading manifest file 'robotarium_examples.egg-info/SOURCES.txt'
+[0.683s] writing manifest file 'robotarium_examples.egg-info/SOURCES.txt'
+[0.684s] running build_ext
+[0.684s] Creating /home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages/robotarium-examples.egg-link (link to .)
+[0.685s] Installing barrier_certificates script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing consensus script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing consensus_fewer_errors script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing formation_control script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing leader_follower script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing leader_follower_save_data script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing si_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing si_go_to_point script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing uni_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing uni_dd_barriers_with_boundary script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing uni_go_to_point script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing uni_go_to_pose_clf script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.685s] Installing uni_go_to_pose_hybrid script to /home/abhinav/robotarium_ws/install/robotarium_examples/lib/robotarium_examples
+[0.686s] 
+[0.686s] Installed /home/abhinav/robotarium_ws/build/robotarium_examples
+[0.686s] running symlink_data
+[0.686s] symbolically linking /home/abhinav/robotarium_ws/build/robotarium_examples/resource/robotarium_examples -> /home/abhinav/robotarium_ws/install/robotarium_examples/share/ament_index/resource_index/packages
+[0.686s] symbolically linking /home/abhinav/robotarium_ws/build/robotarium_examples/package.xml -> /home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples
+[0.703s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_examples' returned '0': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_examples/build --no-deps symlink_data --force

@@ -1,0 +1,23 @@
+[0.773s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_bringup': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data --force
+[0.934s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.934s]   warnings.warn(
+[0.954s] running develop
+[1.072s] running egg_info
+[1.072s] writing robotarium_bringup.egg-info/PKG-INFO
+[1.072s] writing dependency_links to robotarium_bringup.egg-info/dependency_links.txt
+[1.072s] writing entry points to robotarium_bringup.egg-info/entry_points.txt
+[1.072s] writing requirements to robotarium_bringup.egg-info/requires.txt
+[1.072s] writing top-level names to robotarium_bringup.egg-info/top_level.txt
+[1.074s] reading manifest file 'robotarium_bringup.egg-info/SOURCES.txt'
+[1.075s] writing manifest file 'robotarium_bringup.egg-info/SOURCES.txt'
+[1.075s] running build_ext
+[1.076s] Creating /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium-bringup.egg-link (link to .)
+[1.076s] Installing spawn_gritsbotx script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[1.076s] Installing spawn_robot script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[1.076s] 
+[1.077s] Installed /home/abhinav/robotarium_ws/build/robotarium_bringup
+[1.077s] running symlink_data
+[1.077s] symbolically linking /home/abhinav/robotarium_ws/build/robotarium_bringup/resource/robotarium_bringup -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/ament_index/resource_index/packages
+[1.077s] symbolically linking /home/abhinav/robotarium_ws/build/robotarium_bringup/package.xml -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup
+[1.077s] symbolically linking /home/abhinav/robotarium_ws/build/robotarium_bringup/launch/spawn_robotarium.launch.py -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/launch
+[1.098s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_bringup' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data --force

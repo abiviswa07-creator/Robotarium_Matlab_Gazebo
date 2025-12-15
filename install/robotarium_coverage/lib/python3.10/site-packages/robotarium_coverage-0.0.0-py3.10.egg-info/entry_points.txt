@@ -1,0 +1,6 @@
+[console_scripts]
+frontier_coverage = robotarium_coverage.frontier_coverage:main
+pf_coverage = robotarium_coverage.pf_coverage:main
+sweep_coverage = robotarium_coverage.sweep_coverage:main
+voronoi_coverage = robotarium_coverage.voronoi_coverage:main
+

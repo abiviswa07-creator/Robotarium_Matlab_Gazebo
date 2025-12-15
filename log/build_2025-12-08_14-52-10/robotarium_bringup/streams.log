@@ -1,0 +1,45 @@
+[0.759s] Invoking command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_bringup': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_bringup build --build-base /home/abhinav/robotarium_ws/build/robotarium_bringup/build install --record /home/abhinav/robotarium_ws/build/robotarium_bringup/install.log --install-scripts $base/lib/robotarium_bringup --single-version-externally-managed install_data
+[0.919s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.919s]   warnings.warn(
+[0.926s] running egg_info
+[0.926s] creating ../../../build/robotarium_bringup/robotarium_bringup.egg-info
+[0.927s] writing ../../../build/robotarium_bringup/robotarium_bringup.egg-info/PKG-INFO
+[0.927s] writing dependency_links to ../../../build/robotarium_bringup/robotarium_bringup.egg-info/dependency_links.txt
+[0.927s] writing entry points to ../../../build/robotarium_bringup/robotarium_bringup.egg-info/entry_points.txt
+[0.927s] writing requirements to ../../../build/robotarium_bringup/robotarium_bringup.egg-info/requires.txt
+[0.927s] writing top-level names to ../../../build/robotarium_bringup/robotarium_bringup.egg-info/top_level.txt
+[0.928s] writing manifest file '../../../build/robotarium_bringup/robotarium_bringup.egg-info/SOURCES.txt'
+[0.929s] reading manifest file '../../../build/robotarium_bringup/robotarium_bringup.egg-info/SOURCES.txt'
+[0.929s] writing manifest file '../../../build/robotarium_bringup/robotarium_bringup.egg-info/SOURCES.txt'
+[0.930s] running build
+[0.930s] running build_py
+[0.930s] creating /home/abhinav/robotarium_ws/build/robotarium_bringup/build
+[0.930s] creating /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib
+[0.930s] creating /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup
+[0.930s] copying robotarium_bringup/spawn_gritsbotx.py -> /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup
+[0.930s] copying robotarium_bringup/__init__.py -> /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup
+[0.930s] copying robotarium_bringup/spawn_robot.py -> /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup
+[0.930s] running install
+[0.931s] running install_lib
+[0.931s] creating /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup
+[0.931s] copying /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup/spawn_gritsbotx.py -> /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup
+[0.931s] copying /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup
+[0.932s] copying /home/abhinav/robotarium_ws/build/robotarium_bringup/build/lib/robotarium_bringup/spawn_robot.py -> /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup
+[0.932s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup/spawn_gritsbotx.py to spawn_gritsbotx.cpython-310.pyc
+[0.933s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup/__init__.py to __init__.cpython-310.pyc
+[0.933s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup/spawn_robot.py to spawn_robot.cpython-310.pyc
+[0.933s] running install_data
+[0.933s] creating /home/abhinav/robotarium_ws/install/robotarium_bringup/share/ament_index
+[0.934s] creating /home/abhinav/robotarium_ws/install/robotarium_bringup/share/ament_index/resource_index
+[0.934s] creating /home/abhinav/robotarium_ws/install/robotarium_bringup/share/ament_index/resource_index/packages
+[0.934s] copying resource/robotarium_bringup -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/ament_index/resource_index/packages
+[0.934s] copying package.xml -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup
+[0.934s] creating /home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/launch
+[0.934s] copying launch/spawn_robotarium.launch.py -> /home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/launch
+[0.934s] running install_egg_info
+[0.936s] Copying ../../../build/robotarium_bringup/robotarium_bringup.egg-info to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages/robotarium_bringup-1.0.0-py3.10.egg-info
+[0.936s] running install_scripts
+[0.951s] Installing spawn_gritsbotx script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[0.951s] Installing spawn_robot script to /home/abhinav/robotarium_ws/install/robotarium_bringup/lib/robotarium_bringup
+[0.951s] writing list of installed files to '/home/abhinav/robotarium_ws/build/robotarium_bringup/install.log'
+[0.968s] Invoked command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_bringup' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_bringup build --build-base /home/abhinav/robotarium_ws/build/robotarium_bringup/build install --record /home/abhinav/robotarium_ws/build/robotarium_bringup/install.log --install-scripts $base/lib/robotarium_bringup --single-version-externally-managed install_data

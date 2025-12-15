@@ -1,0 +1,37 @@
+[0.198s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+[0.541s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+[0.547s] Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo
+[0.552s] -- Install configuration: ""
+[0.552s] -- Execute custom install script
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/gritsbotx/model.config
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/gritsbotx/model.sdf
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/overhead_camera/model.config
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/overhead_camera/model.sdf
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium/meshes/robotarium.dae
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium/model.config
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium/model.sdf
+[0.553s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium_tabletop/materials/scripts/checkered_ground_plane.material
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium_tabletop/materials/textures/checkered_ground_plane1.jpg
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium_tabletop/meshes/robotarium_tabletop.dae
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium_tabletop/model.config
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//models/robotarium_tabletop/model.sdf
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//worlds/empty/empty.world
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//worlds/robotarium/robotarium.world
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//worlds/robotarium/robotarium_tabletop.world
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo//worlds/robotarium/robotarium_with_camera.world
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/ament_index/resource_index/package_run_dependencies/robotarium_gazebo
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/ament_index/resource_index/parent_prefix_path/robotarium_gazebo
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/environment/ament_prefix_path.sh
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/environment/ament_prefix_path.dsv
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/environment/path.sh
+[0.554s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/environment/path.dsv
+[0.555s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/local_setup.bash
+[0.555s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/local_setup.sh
+[0.555s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/local_setup.zsh
+[0.555s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/local_setup.dsv
+[0.555s] -- Symlinking: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.dsv
+[0.561s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/ament_index/resource_index/packages/robotarium_gazebo
+[0.561s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/cmake/robotarium_gazeboConfig.cmake
+[0.561s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/cmake/robotarium_gazeboConfig-version.cmake
+[0.561s] -- Up-to-date symlink: /home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.xml
+[0.563s] Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo

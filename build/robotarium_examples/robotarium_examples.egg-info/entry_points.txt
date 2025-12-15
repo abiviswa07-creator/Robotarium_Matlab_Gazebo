@@ -1,0 +1,15 @@
+[console_scripts]
+barrier_certificates = robotarium_examples.barrier_certificates.barrier_certificates:main
+consensus = robotarium_examples.consensus.consensus:main
+consensus_fewer_errors = robotarium_examples.consensus_fewer_errors.consensus_fewer_errors:main
+formation_control = robotarium_examples.formation_control.formation_control:main
+leader_follower = robotarium_examples.leader_follower_static.leader_follower:main
+leader_follower_save_data = robotarium_examples.data_saving.leader_follower_save_data:main
+si_barriers_with_boundary = robotarium_examples.barrier_certificates.si_barriers_with_boundary_example:main
+si_go_to_point = robotarium_examples.go_to_point.si_go_to_point:main
+uni_barriers_with_boundary = robotarium_examples.barrier_certificates.uni_barriers_with_boundary_example:main
+uni_dd_barriers_with_boundary = robotarium_examples.barrier_certificates.uni_dd_barrier_with_boundary:main
+uni_go_to_point = robotarium_examples.go_to_point.uni_go_to_point:main
+uni_go_to_pose_clf = robotarium_examples.go_to_pose.uni_go_to_pose_clf:main
+uni_go_to_pose_hybrid = robotarium_examples.go_to_pose.uni_go_to_pose_hybrid:main
+

@@ -1,0 +1,459 @@
+[0.069s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.069s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7b40f3362620>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b40f33620b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b40f33620b0>>)
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.182s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/abhinav/robotarium_ws'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.182s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extension 'ignore'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extension 'ignore_ament_install'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extensions ['colcon_pkg']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extension 'colcon_pkg'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extensions ['colcon_meta']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extension 'colcon_meta'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extensions ['ros']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotarium_coverage) by extension 'ros'
+[0.192s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotarium_coverage' with type 'ros.ament_python' and name 'robotarium_coverage'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium) by extension 'ros'
+[0.193s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotarium/robotarium' with type 'ros.ament_cmake' and name 'robotarium'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_bringup) by extension 'ros'
+[0.194s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotarium/robotarium_bringup' with type 'ros.ament_python' and name 'robotarium_bringup'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_docs/images) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_examples) by extension 'ros'
+[0.196s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotarium/robotarium_examples' with type 'ros.ament_python' and name 'robotarium_examples'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_gazebo) by extension 'ros'
+[0.197s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotarium/robotarium_gazebo' with type 'ros.ament_cmake' and name 'robotarium_gazebo'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_robotarium/robotarium_node) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_robotarium/robotarium_node' with type 'ros.ament_python' and name 'robotarium_node'
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.198s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.218s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.219s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/abhinav/robotarium_ws/install
+[0.220s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 489 installed packages in /opt/ros/humble
+[0.221s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium_bringup', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_target' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_clean_cache' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_clean_first' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'cmake_force_configure' from command line to 'False'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'ament_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'catkin_cmake_args' from command line to 'None'
+[0.260s] Level 5:colcon.colcon_core.verb:set package 'robotarium_coverage' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.260s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium_coverage' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium_coverage', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium_coverage', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/robotarium_coverage', 'symlink_install': True, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium_gazebo', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium_node', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node', 'symlink_install': True, 'test_result_base': None}
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_target' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_clean_cache' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_clean_first' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'cmake_force_configure' from command line to 'False'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'ament_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'catkin_cmake_args' from command line to 'None'
+[0.261s] Level 5:colcon.colcon_core.verb:set package 'robotarium' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.261s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium', 'symlink_install': True, 'test_result_base': None}
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_args' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_target' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_clean_cache' from command line to 'False'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_clean_first' from command line to 'False'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'cmake_force_configure' from command line to 'False'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'ament_cmake_args' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'catkin_cmake_args' from command line to 'None'
+[0.262s] Level 5:colcon.colcon_core.verb:set package 'robotarium_examples' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.262s] DEBUG:colcon.colcon_core.verb:Building package 'robotarium_examples' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/abhinav/robotarium_ws/build/robotarium_examples', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/abhinav/robotarium_ws/install/robotarium_examples', 'merge_install': False, 'path': '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_examples', 'symlink_install': True, 'test_result_base': None}
+[0.262s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.263s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.263s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_bringup' with build type 'ament_python'
+[0.263s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_bringup', 'ament_prefix_path')
+[0.264s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/ament_prefix_path.ps1'
+[0.265s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/ament_prefix_path.dsv'
+[0.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/ament_prefix_path.sh'
+[0.266s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.266s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.268s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_gazebo' with build type 'ament_cmake'
+[0.268s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_gazebo'
+[0.269s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.269s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.271s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node' with build type 'ament_python'
+[0.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_node', 'ament_prefix_path')
+[0.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/ament_prefix_path.ps1'
+[0.271s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/ament_prefix_path.dsv'
+[0.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/ament_prefix_path.sh'
+[0.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.272s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.286s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abhinav/robotarium_ws/src/robotarium_coverage' with build type 'ament_python'
+[0.286s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_coverage', 'ament_prefix_path')
+[0.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/ament_prefix_path.ps1'
+[0.287s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/ament_prefix_path.dsv'
+[0.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/ament_prefix_path.sh'
+[0.287s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.287s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.462s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_bringup'
+[0.462s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.462s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+[0.632s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node'
+[0.632s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.632s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.806s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abhinav/robotarium_ws/src/robotarium_coverage'
+[0.806s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.806s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium_gazebo -- -j8 -l8
+[0.816s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo
+[0.831s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_gazebo)
+[0.832s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium_gazebo
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo' for CMake module files
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo' for CMake config files
+[0.833s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_gazebo', 'cmake_prefix_path')
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.ps1'
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.sh'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/bin'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/lib/pkgconfig/robotarium_gazebo.pc'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/lib/python3.10/site-packages'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/bin'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.ps1'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.dsv'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.sh'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.bash'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.zsh'
+[0.838s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/colcon-core/packages/robotarium_gazebo)
+[0.838s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_gazebo)
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo' for CMake module files
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo' for CMake config files
+[0.839s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_gazebo', 'cmake_prefix_path')
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.ps1'
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.dsv'
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/hook/cmake_prefix_path.sh'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/bin'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/lib/pkgconfig/robotarium_gazebo.pc'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/lib/python3.10/site-packages'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_gazebo/bin'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.ps1'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.dsv'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.sh'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.bash'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/robotarium_gazebo/package.zsh'
+[0.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_gazebo/share/colcon-core/packages/robotarium_gazebo)
+[1.071s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_bringup': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data
+[1.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_node': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_node/build --no-deps symlink_data
+[1.074s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_coverage': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_coverage/build --no-deps symlink_data
+[1.435s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_node', 'pythonpath_develop')
+[1.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_node/share/robotarium_node/hook/pythonpath_develop.ps1'
+[1.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_node' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_node/build --no-deps symlink_data
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/build/robotarium_node/share/robotarium_node/hook/pythonpath_develop.dsv'
+[1.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_node/share/robotarium_node/hook/pythonpath_develop.sh'
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node' for CMake module files
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node' for CMake config files
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node/lib'
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node/bin'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node/lib/pkgconfig/robotarium_node.pc'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages'
+[1.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_node', 'pythonpath')
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/pythonpath.ps1'
+[1.439s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/pythonpath.dsv'
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/hook/pythonpath.sh'
+[1.440s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_node/bin'
+[1.440s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_node)
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/package.ps1'
+[1.441s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/package.dsv'
+[1.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/package.sh'
+[1.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/package.bash'
+[1.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/package.zsh'
+[1.442s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_node/share/colcon-core/packages/robotarium_node)
+[1.443s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_bringup', 'pythonpath_develop')
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_bringup/share/robotarium_bringup/hook/pythonpath_develop.ps1'
+[1.443s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_bringup' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_bringup/build --no-deps symlink_data
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/build/robotarium_bringup/share/robotarium_bringup/hook/pythonpath_develop.dsv'
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_bringup/share/robotarium_bringup/hook/pythonpath_develop.sh'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup' for CMake module files
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup' for CMake config files
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup/lib'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup/bin'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/pkgconfig/robotarium_bringup.pc'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages'
+[1.445s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_bringup', 'pythonpath')
+[1.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/pythonpath.ps1'
+[1.445s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/pythonpath.dsv'
+[1.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/hook/pythonpath.sh'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_bringup/bin'
+[1.445s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_bringup)
+[1.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/package.ps1'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/package.dsv'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/package.sh'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/package.bash'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_bringup/share/robotarium_bringup/package.zsh'
+[1.447s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_bringup/share/colcon-core/packages/robotarium_bringup)
+[1.447s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium' with build type 'ament_cmake'
+[1.447s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium'
+[1.447s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.447s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.450s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_examples' with build type 'ament_python'
+[1.450s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_examples', 'ament_prefix_path')
+[1.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/ament_prefix_path.ps1'
+[1.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/ament_prefix_path.dsv'
+[1.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/ament_prefix_path.sh'
+[1.451s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.451s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.454s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_coverage', 'pythonpath_develop')
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_coverage/share/robotarium_coverage/hook/pythonpath_develop.ps1'
+[1.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_coverage' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_coverage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_coverage/build --no-deps symlink_data
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/build/robotarium_coverage/share/robotarium_coverage/hook/pythonpath_develop.dsv'
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_coverage/share/robotarium_coverage/hook/pythonpath_develop.sh'
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage' for CMake module files
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage' for CMake config files
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage/lib'
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage/bin'
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/pkgconfig/robotarium_coverage.pc'
+[1.455s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages'
+[1.456s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_coverage', 'pythonpath')
+[1.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/pythonpath.ps1'
+[1.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/pythonpath.dsv'
+[1.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/hook/pythonpath.sh'
+[1.457s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_coverage/bin'
+[1.457s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_coverage)
+[1.457s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/package.ps1'
+[1.457s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/package.dsv'
+[1.457s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/package.sh'
+[1.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/package.bash'
+[1.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_coverage/share/robotarium_coverage/package.zsh'
+[1.458s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_coverage/share/colcon-core/packages/robotarium_coverage)
+[1.461s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium -- -j8 -l8
+[1.644s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_examples'
+[1.644s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.644s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium' returned '0': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --build /home/abhinav/robotarium_ws/build/robotarium -- -j8 -l8
+[1.649s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium
+[1.662s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium)
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium' for CMake module files
+[1.663s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium' returned '0': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_bringup:/opt/ros/humble PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --install /home/abhinav/robotarium_ws/build/robotarium
+[1.663s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium' for CMake config files
+[1.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium', 'cmake_prefix_path')
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.ps1'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.dsv'
+[1.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.sh'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/bin'
+[1.664s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/lib/pkgconfig/robotarium.pc'
+[1.665s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/lib/python3.10/site-packages'
+[1.665s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/bin'
+[1.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.ps1'
+[1.665s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.dsv'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.sh'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.bash'
+[1.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.zsh'
+[1.666s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium/share/colcon-core/packages/robotarium)
+[1.667s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium)
+[1.667s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium' for CMake module files
+[1.667s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium' for CMake config files
+[1.667s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium', 'cmake_prefix_path')
+[1.667s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.ps1'
+[1.667s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.dsv'
+[1.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/hook/cmake_prefix_path.sh'
+[1.668s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/bin'
+[1.668s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/lib/pkgconfig/robotarium.pc'
+[1.668s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/lib/python3.10/site-packages'
+[1.668s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium/bin'
+[1.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.ps1'
+[1.669s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.dsv'
+[1.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.sh'
+[1.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.bash'
+[1.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium/share/robotarium/package.zsh'
+[1.670s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium/share/colcon-core/packages/robotarium)
+[1.878s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/abhinav/robotarium_ws/build/robotarium_examples': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_examples/build --no-deps symlink_data
+[2.177s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_examples', 'pythonpath_develop')
+[2.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_examples/share/robotarium_examples/hook/pythonpath_develop.ps1'
+[2.178s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/abhinav/robotarium_ws/build/robotarium_examples' returned '0': AMENT_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium:/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium_coverage:/opt/ros/humble CMAKE_PREFIX_PATH=/home/abhinav/robotarium_ws/install/robotarium_gazebo:/home/abhinav/robotarium_ws/install/robotarium PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_node:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_bringup:/home/abhinav/robotarium_ws/install/robotarium_bringup/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_examples:/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages:/home/abhinav/robotarium_ws/build/robotarium_coverage:/home/abhinav/robotarium_ws/install/robotarium_coverage/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/abhinav/robotarium_ws/build/robotarium_examples/build --no-deps symlink_data
+[2.178s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/build/robotarium_examples/share/robotarium_examples/hook/pythonpath_develop.dsv'
+[2.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/build/robotarium_examples/share/robotarium_examples/hook/pythonpath_develop.sh'
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples' for CMake module files
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples' for CMake config files
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples/lib'
+[2.179s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples/bin'
+[2.180s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples/lib/pkgconfig/robotarium_examples.pc'
+[2.180s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples/lib/python3.10/site-packages'
+[2.180s] Level 1:colcon.colcon_core.shell:create_environment_hook('robotarium_examples', 'pythonpath')
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/pythonpath.ps1'
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/pythonpath.dsv'
+[2.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/hook/pythonpath.sh'
+[2.181s] Level 1:colcon.colcon_core.environment:checking '/home/abhinav/robotarium_ws/install/robotarium_examples/bin'
+[2.181s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robotarium_examples)
+[2.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/package.ps1'
+[2.181s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/package.dsv'
+[2.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/package.sh'
+[2.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/package.bash'
+[2.182s] INFO:colcon.colcon_core.shell:Creating package script '/home/abhinav/robotarium_ws/install/robotarium_examples/share/robotarium_examples/package.zsh'
+[2.182s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/abhinav/robotarium_ws/install/robotarium_examples/share/colcon-core/packages/robotarium_examples)
+[2.182s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.182s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.182s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.182s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.186s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.186s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.186s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.193s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.193s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhinav/robotarium_ws/install/local_setup.ps1'
+[2.194s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhinav/robotarium_ws/install/_local_setup_util_ps1.py'
+[2.195s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhinav/robotarium_ws/install/setup.ps1'
+[2.196s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhinav/robotarium_ws/install/local_setup.sh'
+[2.196s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/abhinav/robotarium_ws/install/_local_setup_util_sh.py'
+[2.196s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhinav/robotarium_ws/install/setup.sh'
+[2.197s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhinav/robotarium_ws/install/local_setup.bash'
+[2.197s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhinav/robotarium_ws/install/setup.bash'
+[2.198s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/abhinav/robotarium_ws/install/local_setup.zsh'
+[2.198s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/abhinav/robotarium_ws/install/setup.zsh'

@@ -1,0 +1,69 @@
+[0.750s] Invoking command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_node build --build-base /home/abhinav/robotarium_ws/build/robotarium_node/build install --record /home/abhinav/robotarium_ws/build/robotarium_node/install.log --install-scripts $base/lib/robotarium_node --single-version-externally-managed install_data
+[0.913s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[0.913s]   warnings.warn(
+[0.920s] running egg_info
+[0.921s] creating ../../../build/robotarium_node/robotarium_node.egg-info
+[0.921s] writing ../../../build/robotarium_node/robotarium_node.egg-info/PKG-INFO
+[0.921s] writing dependency_links to ../../../build/robotarium_node/robotarium_node.egg-info/dependency_links.txt
+[0.921s] writing entry points to ../../../build/robotarium_node/robotarium_node.egg-info/entry_points.txt
+[0.921s] writing requirements to ../../../build/robotarium_node/robotarium_node.egg-info/requires.txt
+[0.921s] writing top-level names to ../../../build/robotarium_node/robotarium_node.egg-info/top_level.txt
+[0.921s] writing manifest file '../../../build/robotarium_node/robotarium_node.egg-info/SOURCES.txt'
+[0.923s] reading manifest file '../../../build/robotarium_node/robotarium_node.egg-info/SOURCES.txt'
+[0.924s] writing manifest file '../../../build/robotarium_node/robotarium_node.egg-info/SOURCES.txt'
+[0.924s] running build
+[0.924s] running build_py
+[0.924s] creating /home/abhinav/robotarium_ws/build/robotarium_node/build
+[0.924s] creating /home/abhinav/robotarium_ws/build/robotarium_node/build/lib
+[0.924s] creating /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node
+[0.924s] copying robotarium_node/robotarium_abc.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node
+[0.924s] copying robotarium_node/__init__.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node
+[0.924s] copying robotarium_node/robotarium.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node
+[0.925s] creating /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/graph.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/transformations.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/__init__.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/coordinates.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/barrier_certificates2.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.925s] copying robotarium_node/utilities/misc.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.926s] copying robotarium_node/utilities/barrier_certificates.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.926s] copying robotarium_node/utilities/controllers.py -> /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities
+[0.926s] running install
+[0.927s] running install_lib
+[0.927s] creating /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node
+[0.927s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/robotarium_abc.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/robotarium.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node
+[0.928s] creating /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/graph.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/transformations.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/__init__.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/coordinates.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/barrier_certificates2.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/misc.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/barrier_certificates.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.928s] copying /home/abhinav/robotarium_ws/build/robotarium_node/build/lib/robotarium_node/utilities/controllers.py -> /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities
+[0.929s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/robotarium_abc.py to robotarium_abc.cpython-310.pyc
+[0.930s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/__init__.py to __init__.cpython-310.pyc
+[0.930s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/robotarium.py to robotarium.cpython-310.pyc
+[0.931s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/graph.py to graph.cpython-310.pyc
+[0.933s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/transformations.py to transformations.cpython-310.pyc
+[0.934s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/__init__.py to __init__.cpython-310.pyc
+[0.934s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/coordinates.py to coordinates.cpython-310.pyc
+[0.935s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/barrier_certificates2.py to barrier_certificates2.cpython-310.pyc
+[0.936s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/misc.py to misc.cpython-310.pyc
+[0.937s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/barrier_certificates.py to barrier_certificates.cpython-310.pyc
+[0.944s] byte-compiling /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node/utilities/controllers.py to controllers.cpython-310.pyc
+[0.946s] running install_data
+[0.946s] creating /home/abhinav/robotarium_ws/install/robotarium_node/share/ament_index
+[0.946s] creating /home/abhinav/robotarium_ws/install/robotarium_node/share/ament_index/resource_index
+[0.946s] creating /home/abhinav/robotarium_ws/install/robotarium_node/share/ament_index/resource_index/packages
+[0.946s] copying resource/robotarium_node -> /home/abhinav/robotarium_ws/install/robotarium_node/share/ament_index/resource_index/packages
+[0.946s] copying package.xml -> /home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node
+[0.946s] creating /home/abhinav/robotarium_ws/install/robotarium_node/share/robotarium_node/launch
+[0.946s] running install_egg_info
+[0.948s] Copying ../../../build/robotarium_node/robotarium_node.egg-info to /home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages/robotarium_node-1.0.0-py3.10.egg-info
+[0.949s] running install_scripts
+[0.972s] Installing robotarium_node script to /home/abhinav/robotarium_ws/install/robotarium_node/lib/robotarium_node
+[0.973s] writing list of installed files to '/home/abhinav/robotarium_ws/build/robotarium_node/install.log'
+[0.995s] Invoked command in '/home/abhinav/robotarium_ws/src/ros2_robotarium/robotarium_node' returned '0': PYTHONPATH=/home/abhinav/robotarium_ws/build/robotarium_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/abhinav/robotarium_ws/install/robotarium_node/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/robotarium_node build --build-base /home/abhinav/robotarium_ws/build/robotarium_node/build install --record /home/abhinav/robotarium_ws/build/robotarium_node/install.log --install-scripts $base/lib/robotarium_node --single-version-externally-managed install_data
